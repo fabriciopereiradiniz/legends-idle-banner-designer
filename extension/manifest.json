@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Legends Idle Banner Designer",
+  "version": "4.5.0",
+  "description": "Turn an image into a pixel crest in Legends Idle. Unofficial community extension.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_title": "Legends Idle Banner Designer",
+    "default_icon": {
+      "16": "banner16.png",
+      "32": "banner32.png",
+      "48": "banner48.png",
+      "128": "banner128.png"
+    },
+    "default_popup": "start.html"
+  },
+  "icons": {
+    "16": "banner16.png",
+    "32": "banner32.png",
+    "48": "banner48.png",
+    "128": "banner128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["banner48.png"],
+      "matches": ["https://legendsidle.lol/*", "https://www.legendsidle.lol/*"]
+    }
+  ]
+}
