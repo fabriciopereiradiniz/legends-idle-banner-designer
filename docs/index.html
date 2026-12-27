@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Legends Idle Banner Designer</title>
+    <meta
+      name="description"
+      content="Create 64 × 64 clan crests from your images in Legends Idle. Download the free, unofficial desktop extension and follow the illustrated guide."
+    />
+    <meta name="theme-color" content="#0b1422" />
+    <meta property="og:title" content="Legends Idle Banner Designer" />
+    <meta
+      property="og:image"
+      content="https://fabriciopereiradiniz.github.io/legends-idle-banner-designer/banner.png"
+    />
+    <link rel="icon" href="mascot.png" />
+    <link
+      rel="preload"
+      href="Jersey10-Regular.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#home"
+          ><img width="42" height="42" src="mascot.png" alt="" />Banner
+          Designer</a
+        >
+        <nav>
+          <a href="#guide" data-t="guide">Guide</a
+          ><a
+            href="https://github.com/fabriciopereiradiniz/legends-idle-banner-designer"
+            class="git"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+              fill="currentColor"
+            >
+              <path
+                d="M5 0h6v1H5ZM3 1h10v1H3ZM2 2h12v1H2ZM1 3h3v1H1ZM5 3h6v1H5ZM12 3h3v1H12ZM1 4h3v1H1ZM12 4h3v1H12ZM0 5h4v1H0ZM12 5h4v1H12ZM0 6h3v2H0ZM13 6h3v2H13ZM0 8h4v1H0ZM12 8h4v1H12ZM0 9h5v1H0ZM11 9h5v1H11ZM1 10h6v1H1ZM9 10h6v1H9ZM1 11h2v1H1ZM4 11h2v1H4ZM10 11h5v1H10ZM2 12h2v1H2ZM10 12h4v1H10ZM2 13h4v1H2ZM10 13h4v1H10ZM3 14h3v1H3ZM10 14h3v1H10ZM5 15h1v1H5ZM10 15h1v1H10Z"
+              /></svg
+            >GitHub</a
+          >
+          <select id="lang" aria-label="Language / Idioma">
+            <option value="en">English</option>
+            <option value="pt">Português</option>
+            <option value="es">Español</option>
+          </select>
+        </nav>
+      </div>
+    </header>
+    <main id="home">
+      <div class="land">
+        <div class="wrap hero">
+          <div class="intro">
+            <div class="tag" data-t="tag">Unofficial desktop extension</div>
+            <h1>Legends Idle<br /><span>Banner Designer</span></h1>
+            <p data-t="desc">
+              Turn an image into a clan crest. Crop it, preview it on shields
+              and banners, then let the extension draw it in the game.
+            </p>
+            <div class="links">
+              <a
+                class="primary"
+                href="https://github.com/fabriciopereiradiniz/legends-idle-banner-designer/releases/latest/download/Legends-Idle-Banner-Designer.zip"
+                ><svg
+                  aria-hidden="true"
+                  width="23"
+                  height="23"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M7 0h2v7h2V5h2v3h-2v2H9v2H7v-2H5V8H3V5h2v2h2zM1 11h2v3h10v-3h2v5H1z"
+                  /></svg
+                ><span data-t="download">Download ZIP</span></a
+              >
+              <a href="#guide" class="secondary" data-t="how">How to install</a>
+            </div>
+            <div class="meta">Chrome · Edge · Opera · Brave</div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <div class="halo"></div>
+            <img src="mascot.png" alt="" /><i>✦</i><i>✦</i><i>✦</i>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="wrap">
+          <div>64 × 64 <span data-t="grid">Pixel canvas</span></div>
+          <b>◆</b>
+          <div>32 <span data-t="colors">Game colors</span></div>
+          <b>◆</b>
+          <div>11 <span data-t="langs">Languages</span></div>
+        </div>
+      </div>
+      <section id="guide" class="wrap">
+        <div class="heading">
+          <h2 data-t="guide">Guide</h2>
+          <div class="switch">
+            <button id="install" aria-pressed="true" data-t="install">
+              Install</button
+            ><button id="use" aria-pressed="false" data-t="use">Draw</button>
+          </div>
+        </div>
+        <div class="tutorial">
+          <div>
+            <div id="browserTools">
+              <label for="browser" data-t="browser">Browser</label>
+              <select id="browser">
+                <option value="chrome">Google Chrome</option>
+                <option value="edge">Microsoft Edge</option>
+                <option value="opera">Opera</option>
+                <option value="brave">Brave</option>
+              </select>
+              <div class="addr">
+                <code id="address">chrome://extensions/</code
+                ><button id="copy" data-t="copy">Copy</button>
+              </div>
+            </div>
+            <ol id="steps" aria-live="polite">
+              <li>Download and extract the ZIP.</li>
+              <li>Open chrome://extensions/ and enable Developer mode.</li>
+              <li>
+                Click Load unpacked and choose the folder containing
+                manifest.json.
+              </li>
+            </ol>
+          </div>
+          <figure>
+            <div class="media">
+              <img
+                id="demo"
+                width="960"
+                height="560"
+                src="install-en.gif"
+                alt="Illustrated installation in Chrome"
+              /><canvas
+                id="still"
+                role="img"
+                hidden
+                width="960"
+                height="560"
+              ></canvas>
+            </div>
+            <figcaption>
+              <span id="caption">Example in Chrome</span
+              ><button id="play" type="button">Pause GIF</button>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          <a href="https://github.com/fabriciopereiradiniz"
+            >@fabriciopereiradiniz</a
+          >
+          ·
+          <a
+            href="https://github.com/fabriciopereiradiniz/legends-idle-banner-designer/releases"
+            data-t="releases"
+            >All releases</a
+          >
+          ·
+          <a
+            href="https://github.com/fabriciopereiradiniz/legends-idle-banner-designer/blob/main/LICENSE"
+            data-t="license"
+            >License</a
+          >
+        </div>
+        <p data-t="notice">
+          Independent community project. No affiliation with Riot Games, League
+          of Legends or Legends Idle. All third-party rights belong to their
+          respective owners.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
